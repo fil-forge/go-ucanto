@@ -1,7 +1,7 @@
 package transport
 
 import (
-	"github.com/storacha/go-ucanto/core/message"
+	"github.com/fil-forge/go-ucanto/core/message"
 )
 
 type RequestEncoder interface {

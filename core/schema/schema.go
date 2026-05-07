@@ -2,8 +2,8 @@ package schema
 
 import (
 	"github.com/ipld/go-ipld-prime/node/basicnode"
-	"github.com/storacha/go-ucanto/core/ipld"
-	"github.com/storacha/go-ucanto/core/result/failure"
+	"github.com/fil-forge/go-ucanto/core/ipld"
+	"github.com/fil-forge/go-ucanto/core/result/failure"
 )
 
 type Reader[I, O any] interface {

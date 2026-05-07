@@ -1,8 +1,8 @@
 package transaction
 
 import (
-	"github.com/storacha/go-ucanto/core/receipt/fx"
-	"github.com/storacha/go-ucanto/core/result"
+	"github.com/fil-forge/go-ucanto/core/receipt/fx"
+	"github.com/fil-forge/go-ucanto/core/result"
 )
 
 // Transaction defines a result & effect pair, used by provider that wishes to

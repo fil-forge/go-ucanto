@@ -4,7 +4,7 @@ import (
 	"crypto/sha256"
 
 	"github.com/multiformats/go-multihash"
-	"github.com/storacha/go-ucanto/core/ipld/hash"
+	"github.com/fil-forge/go-ucanto/core/ipld/hash"
 )
 
 // sha2-256

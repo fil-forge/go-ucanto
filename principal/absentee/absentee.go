@@ -1,9 +1,9 @@
 package absentee
 
 import (
-	"github.com/storacha/go-ucanto/did"
-	"github.com/storacha/go-ucanto/ucan"
-	"github.com/storacha/go-ucanto/ucan/crypto/signature"
+	"github.com/fil-forge/go-ucanto/did"
+	"github.com/fil-forge/go-ucanto/ucan"
+	"github.com/fil-forge/go-ucanto/ucan/crypto/signature"
 )
 
 type absentee struct {

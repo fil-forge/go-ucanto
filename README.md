@@ -1,13 +1,13 @@
 # go-ucanto
 
-[![Go Report Card](https://goreportcard.com/badge/github.com/storacha/go-ucanto)](https://goreportcard.com/report/github.com/storacha/go-ucanto)
+[![Go Report Card](https://goreportcard.com/badge/github.com/fil-forge/go-ucanto)](https://goreportcard.com/report/github.com/fil-forge/go-ucanto)
 
 Ucanto UCAN RPC in Golang.
 
 ## Install
 
 ```console
-go get github.com/storacha/go-ucanto
+go get github.com/fil-forge/go-ucanto
 ```
 
 ## Usage
@@ -183,7 +183,7 @@ func main() {
 
 ## API
 
-[pkg.go.dev Reference](https://pkg.go.dev/github.com/storacha/go-ucanto)
+[pkg.go.dev Reference](https://pkg.go.dev/github.com/fil-forge/go-ucanto)
 
 ## Related
 
@@ -191,7 +191,7 @@ func main() {
 
 ## Contributing
 
-Feel free to join in. All welcome. Please [open an issue](https://github.com/storacha/go-ucanto/issues)!
+Feel free to join in. All welcome. Please [open an issue](https://github.com/fil-forge/go-ucanto/issues)!
 
 ## License
 

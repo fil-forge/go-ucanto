@@ -4,8 +4,8 @@ import (
 	"testing"
 
 	"github.com/ipld/go-ipld-prime/datamodel"
-	"github.com/storacha/go-ucanto/core/ipld/codec/cbor"
-	udm "github.com/storacha/go-ucanto/core/result/ok/datamodel"
+	"github.com/fil-forge/go-ucanto/core/ipld/codec/cbor"
+	udm "github.com/fil-forge/go-ucanto/core/result/ok/datamodel"
 	"github.com/stretchr/testify/require"
 )
 

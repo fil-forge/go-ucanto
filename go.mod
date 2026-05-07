@@ -1,4 +1,4 @@
-module github.com/storacha/go-ucanto
+module github.com/fil-forge/go-ucanto
 
 go 1.24.4
 

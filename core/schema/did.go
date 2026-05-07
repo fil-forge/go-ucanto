@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/storacha/go-ucanto/core/result/failure"
-	"github.com/storacha/go-ucanto/did"
+	"github.com/fil-forge/go-ucanto/core/result/failure"
+	"github.com/fil-forge/go-ucanto/did"
 )
 
 type didConfig struct {

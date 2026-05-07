@@ -3,9 +3,9 @@ package ucan
 import (
 	"fmt"
 
-	"github.com/storacha/go-ucanto/did"
-	"github.com/storacha/go-ucanto/ucan/crypto/signature"
-	udm "github.com/storacha/go-ucanto/ucan/datamodel/ucan"
+	"github.com/fil-forge/go-ucanto/did"
+	"github.com/fil-forge/go-ucanto/ucan/crypto/signature"
+	udm "github.com/fil-forge/go-ucanto/ucan/datamodel/ucan"
 )
 
 type UCAN interface {
