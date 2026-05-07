@@ -4,8 +4,8 @@ import (
 	"testing"
 
 	"github.com/ipld/go-ipld-prime"
-	"github.com/storacha/go-ucanto/core/ipld/codec/json"
-	"github.com/storacha/go-ucanto/testing/helpers"
+	"github.com/fil-forge/go-ucanto/core/ipld/codec/json"
+	"github.com/fil-forge/go-ucanto/testing/helpers"
 	"github.com/stretchr/testify/require"
 )
 

@@ -4,11 +4,11 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/storacha/go-ucanto/core/dag/blockstore"
-	"github.com/storacha/go-ucanto/core/delegation"
-	"github.com/storacha/go-ucanto/principal"
-	edverifier "github.com/storacha/go-ucanto/principal/ed25519/verifier"
-	"github.com/storacha/go-ucanto/ucan"
+	"github.com/fil-forge/go-ucanto/core/dag/blockstore"
+	"github.com/fil-forge/go-ucanto/core/delegation"
+	"github.com/fil-forge/go-ucanto/principal"
+	edverifier "github.com/fil-forge/go-ucanto/principal/ed25519/verifier"
+	"github.com/fil-forge/go-ucanto/ucan"
 )
 
 // NewProofPruner returns a [delegation.ProofPruner] that builds a draft
@@ -20,7 +20,7 @@ import (
 // cap is discovered.
 //
 // attestor must be the verifier of the service that issued the ucan/attest
-// delegations in the proof pool (e.g. the upload-service in the storacha
+// delegations in the proof pool (e.g. the upload-service in the forge
 // network).
 func NewProofPruner[Caveats any](attestor principal.Verifier, cap CapabilityParser[Caveats]) delegation.ProofPruner {
 	return func(issuer ucan.Signer, audience ucan.Principal, capabilities []ucan.Capability[ucan.CaveatBuilder], options ...delegation.Option) (delegation.Proofs, error) {
@@ -99,7 +99,7 @@ func replaceNoCaveatsCaps[Caveats any](capabilities []ucan.Capability[ucan.Cavea
 //
 // The [ValidationContext] Authority must be the verifier of the service that
 // issued the ucan/attest delegations in the pool (e.g. the upload-service in
-// the storacha network). This is what allows non-did:key issuers (such as
+// the forge network). This is what allows non-did:key issuers (such as
 // did:mailto accounts) to be authorized through attestation, without requiring
 // the client to know the specific trust configuration of the server that will
 // ultimately receive the delegation.

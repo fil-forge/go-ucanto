@@ -4,9 +4,9 @@ import (
 	"encoding/json"
 
 	"github.com/ipld/go-ipld-prime"
-	"github.com/storacha/go-ucanto/did"
-	"github.com/storacha/go-ucanto/ucan/crypto"
-	"github.com/storacha/go-ucanto/ucan/crypto/signature"
+	"github.com/fil-forge/go-ucanto/did"
+	"github.com/fil-forge/go-ucanto/ucan/crypto"
+	"github.com/fil-forge/go-ucanto/ucan/crypto/signature"
 )
 
 // Resorce is a string that represents resource a UCAN holder can act upon.

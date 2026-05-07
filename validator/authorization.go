@@ -1,8 +1,8 @@
 package validator
 
 import (
-	"github.com/storacha/go-ucanto/core/delegation"
-	"github.com/storacha/go-ucanto/ucan"
+	"github.com/fil-forge/go-ucanto/core/delegation"
+	"github.com/fil-forge/go-ucanto/ucan"
 )
 
 type Authorization[Caveats any] interface {

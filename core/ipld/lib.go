@@ -6,7 +6,7 @@ import (
 	"github.com/ipld/go-ipld-prime"
 	"github.com/ipld/go-ipld-prime/node/bindnode"
 	"github.com/ipld/go-ipld-prime/schema"
-	"github.com/storacha/go-ucanto/core/ipld/block"
+	"github.com/fil-forge/go-ucanto/core/ipld/block"
 )
 
 type Link = ipld.Link

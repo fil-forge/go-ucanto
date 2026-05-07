@@ -9,7 +9,7 @@ import (
 	"github.com/ipld/go-ipld-prime/datamodel"
 	cidlink "github.com/ipld/go-ipld-prime/linking/cid"
 	"github.com/ipld/go-ipld-prime/node/bindnode"
-	"github.com/storacha/go-ucanto/core/ipld/codec/cbor"
+	"github.com/fil-forge/go-ucanto/core/ipld/codec/cbor"
 	"github.com/stretchr/testify/require"
 )
 

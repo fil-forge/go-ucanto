@@ -7,7 +7,7 @@ import (
 
 	"github.com/ipld/go-ipld-prime"
 	"github.com/ipld/go-ipld-prime/schema"
-	ucanipld "github.com/storacha/go-ucanto/core/ipld"
+	ucanipld "github.com/fil-forge/go-ucanto/core/ipld"
 )
 
 //go:embed failure.ipldsch

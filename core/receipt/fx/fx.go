@@ -1,8 +1,8 @@
 package fx
 
 import (
-	"github.com/storacha/go-ucanto/core/invocation"
-	"github.com/storacha/go-ucanto/ucan"
+	"github.com/fil-forge/go-ucanto/core/invocation"
+	"github.com/fil-forge/go-ucanto/ucan"
 )
 
 type Effects interface {

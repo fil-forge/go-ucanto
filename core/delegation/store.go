@@ -3,7 +3,7 @@ package delegation
 import (
 	"context"
 
-	"github.com/storacha/go-ucanto/core/ipld"
+	"github.com/fil-forge/go-ucanto/core/ipld"
 )
 
 // Store is storage for delegations.
